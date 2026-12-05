@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Navalha de Ouro | Barbearia</title>
+  <meta name="description" content="Barbearia com hora marcada: corte clássico, barba com toalha quente e combo. Agende pelo WhatsApp.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="header">
+    <div class="container header__inner">
+      <a href="#inicio" class="logo">
+        <svg width="26" height="26" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2 22 12 12 22 2 12Z" fill="none" stroke="#C9A24B" stroke-width="2"></path></svg>
+        <span class="logo__text">
+          <span class="logo__name">Navalha de Ouro</span>
+          <span class="logo__tag">BARBEARIA</span>
+        </span>
+      </a>
+
+      <nav class="nav" id="menu" aria-label="Principal">
+        <a href="#servicos">Serviços</a>
+        <a href="#sobre">Sobre</a>
+        <a href="#galeria">Galeria</a>
+        <a href="#depoimentos">Depoimentos</a>
+        <a href="#contato">Localização</a>
+        <a href="#contato" class="btn btn--primary">Agendar no WhatsApp</a>
+      </nav>
+
+      <button class="menu-toggle" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu">
+        <svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" fill="none" stroke="#F2EDE4" stroke-width="2" stroke-linecap="round"></path></svg>
+      </button>
+    </div>
+  </header>
+
+  <main>
+
+    <section class="hero container" id="inicio">
+      <div class="hero__text">
+        <span class="eyebrow">BARBEARIA · HORA MARCADA</span>
+        <h1>Corte clássico, atitude de hoje.</h1>
+        <p>Corte, barba e toalha quente com hora marcada. Chega, relaxa e sai pronto.</p>
+        <div class="hero__buttons">
+          <a href="#contato" class="btn btn--primary">Agendar no WhatsApp</a>
+          <a href="#servicos" class="btn btn--outline">Ver serviços e preços</a>
+        </div>
+        <span class="hero__hours">Seg a sex, 9h às 20h · Sáb, 9h às 18h</span>
+      </div>
+      <img class="hero__img" src="img/hero.jpg" alt="Barbeiro finalizando um corte de cabelo">
+    </section>
+
+    <section class="servicos" id="servicos">
+      <div class="container">
+        <h2>Serviços e preços</h2>
+        <p class="section__sub">Preço claro, sem surpresa na hora de pagar.</p>
+
+        <div class="servicos__lista">
+          <article class="card">
+            <h3>Corte clássico</h3>
+            <p>Tesoura e máquina, com finalização na navalha.</p>
+            <p class="card__preco">R$ 45</p>
+            <span class="card__tempo">30 min</span>
+          </article>
+
+          <article class="card">
+            <h3>Barba com toalha quente</h3>
+            <p>Modelagem, toalha quente e hidratação.</p>
+            <p class="card__preco">R$ 35</p>
+            <span class="card__tempo">25 min</span>
+          </article>
+
+          <article class="card card--destaque">
+            <span class="card__badge">Mais pedido</span>
+            <h3>Combo corte + barba</h3>
+            <p>O pacote completo, no mesmo horário.</p>
+            <p class="card__preco">R$ 70</p>
+            <span class="card__tempo">55 min</span>
+          </article>
+
+          <article class="card">
+            <h3>Sobrancelha</h3>
+            <p>Limpeza e alinhamento na navalha.</p>
+            <p class="card__preco">R$ 15</p>
+            <span class="card__tempo">10 min</span>
+          </article>
+        </div>
+
+        <p class="nota">Valores de exemplo, fictícios.</p>
+      </div>
+    </section>
+
+    <section class="sobre container" id="sobre">
+      <img class="sobre__img" src="img/interior.jpg" alt="Interior da barbearia, com cadeiras de barbeiro e espelhos">
+      <div class="sobre__texto">
+        <h2>Tradição na navalha, cuidado em cada detalhe</h2>
+        <p>A Navalha de Ouro mistura o jeito clássico de barbearia com atendimento de hoje: hora marcada, ambiente tranquilo e acabamento que dura a semana inteira.</p>
+        <ul class="sobre__lista">
+          <li>Hora marcada, sem fila de espera</li>
+          <li>Toalha quente e produtos de qualidade</li>
+          <li>Café e água de cortesia</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="galeria" id="galeria">
+      <div class="container">
+        <h2>Galeria</h2>
+        <p class="section__sub">Cortes, barbas e o ambiente onde tudo acontece.</p>
+
+        <div class="galeria__grade">
+          <img src="img/galeria-1.jpg" alt="Corte degradê finalizado" loading="lazy">
+          <img src="img/galeria-2.jpg" alt="Barba alinhada com navalha" loading="lazy">
+          <img src="img/galeria-3.jpg" alt="Ambiente da barbearia" loading="lazy">
+          <img src="img/galeria-4.jpg" alt="Navalha e toalha quente" loading="lazy">
+          <img src="img/galeria-5.jpg" alt="Cadeira de barbeiro" loading="lazy">
+          <img src="img/galeria-6.jpg" alt="Produtos para barba e cabelo" loading="lazy">
+        </div>
+      </div>
+    </section>
+
+    <section class="depoimentos container" id="depoimentos">
+      <h2>Quem passa por aqui volta</h2>
+      <p class="section__sub">Depoimentos fictícios, para o protótipo.</p>
+
+      <div class="depoimentos__lista">
+        <figure class="depoimento">
+          <blockquote>“Cheguei no horário, saí no horário e o corte ficou impecável.”</blockquote>
+          <figcaption>
+            <span class="depoimento__nome">Rafael M.</span>
+            <span class="depoimento__info">Cliente há 2 anos</span>
+          </figcaption>
+        </figure>
+
+        <figure class="depoimento">
+          <blockquote>“A toalha quente na barba é outro nível. Virou compromisso mensal.”</blockquote>
+          <figcaption>
+            <span class="depoimento__nome">Thiago S.</span>
+            <span class="depoimento__info">Cliente há 1 ano</span>
+          </figcaption>
+        </figure>
+
+        <figure class="depoimento">
+          <blockquote>“Atendimento educado e agendamento fácil pelo WhatsApp.”</blockquote>
+          <figcaption>
+            <span class="depoimento__nome">Bruno A.</span>
+            <span class="depoimento__info">Cliente há 6 meses</span>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="localizacao container" id="contato">
+      <h2>Onde estamos</h2>
+      <p class="section__sub">Venha tomar um café e sair com o visual em dia.</p>
+
+      <div class="localizacao__grade">
+        <div class="localizacao__info">
+          <h3>Endereço</h3>
+          <p>Rua das Palmeiras, 123 · Centro<br>São Paulo, SP <small>(endereço fictício)</small></p>
+
+          <h3>Horários</h3>
+          <ul>
+            <li>Segunda a sexta: 9h às 20h</li>
+            <li>Sábado: 9h às 18h</li>
+            <li>Domingo: fechado</li>
+          </ul>
+
+          <a class="btn btn--primary" href="#contato">Agendar pelo WhatsApp</a>
+        </div>
+
+        <div class="localizacao__mapa">
+          <iframe src="https://www.google.com/maps/embed?pb=!1m10!1m8!1m3!1d457.18831459882676!2d-46.63668326566533!3d-23.550245191602546!3m2!1i1024!2i768!4f13.1!5e0!3m2!1spt-BR!2sbr!4v1796442230056!5m2!1spt-BR!2sbr" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="footer">
+    <div class="container">
+      <p class="footer__nome">Navalha de Ouro</p>
+      <p>© 2026 Navalha de Ouro. Site fictício criado para portfólio.</p>
+      <p class="footer__creditos">
+        Fotos: A. C., Barney Goodman, Michael DeMoya, Allef Vinicius, Joshua Lawrence, Tá Focando, Getty Images, Christin Hume, via
+        <a href="https://unsplash.com" target="_blank" rel="noopener">Unsplash</a>
+      </p>
+    </div>
+  </footer>
+
+  <a class="whatsapp-fab" href="#contato" aria-label="Agendar pelo WhatsApp">
+    <span aria-hidden="true">💬</span>
+  </a>
+  <script src="script.js"></script>
+</body>
+</html>
