@@ -4,7 +4,7 @@ Landing page para uma barbearia **fictícia**, criada como projeto de portfólio
 Mostra o tipo de site que eu desenvolvo para pequenos negócios: rápido,
 responsivo e pensado para levar o cliente até o WhatsApp.
 
-🔗 **Ver ao vivo:** _(link entra aqui depois do Netlify)_
+🔗 **Ver ao vivo:** [navalha-de-ouro-dem.netlify.app](https://navalha-de-ouro-dem.netlify.app)
 
 ## 📱 Prints
 
