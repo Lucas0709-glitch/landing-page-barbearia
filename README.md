@@ -8,9 +8,20 @@ responsivo e pensado para levar o cliente até o WhatsApp.
 
 ## 📱 Prints
 
-| Computador | Celular |
-|---|---|
-| ![Versão desktop](prints/desktop.png) | ![Versão mobile](prints/mobile.png) |
+**Computador**
+
+<img src="prints/desktop.png" alt="Versão para computador" width="800">
+
+
+**Celular**
+
+<table>
+  <tr>
+    <td align="center"><img src="prints/mobile-1.png" alt="Início da página no celular" width="250"><br><sub>Início</sub></td>
+    <td align="center"><img src="prints/mobile-2.png" alt="Serviços e preços no celular" width="250"><br><sub>Serviços</sub></td>
+    <td align="center"><img src="prints/mobile-3.png" alt="Menu hambúrguer aberto no celular" width="250"><br><sub>Menu mobile</sub></td>
+  </tr>
+</table>
 
 ## ✨ O que tem na página
 
